@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+instance/
+data/raw/*
+!data/raw/.gitkeep
+models/*.joblib
+models/metrics.json
+.env
+.DS_Store
+
+# Generated model artifacts and reports
+models/
+reports/

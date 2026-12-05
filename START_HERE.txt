@@ -1,0 +1,23 @@
+SUPPLYCHAIN SENTINEL — START HERE
+
+1) Extract this ZIP into a folder, e.g. D:\AI_Portfolio\SupplyChain_Sentinel
+2) Open that folder in VS Code.
+3) Open Terminal > New Terminal (PowerShell).
+4) Run these commands one at a time:
+
+   py -3.11 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+   python train.py
+   python app.py
+
+5) Open http://127.0.0.1:5000 in your browser.
+
+If PowerShell blocks activation, run this in the same terminal first:
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   .\.venv\Scripts\Activate.ps1
+
+Upload a CSV/XLSX using the dashboard. Download the CSV template first for the required column names. The bundled dataset is synthetic demonstration data. Do not upload confidential company data to a public deployment.
+
+If an error occurs, copy the complete terminal error text and share it in ChatGPT. Do not send passwords, API keys, or private customer data.
