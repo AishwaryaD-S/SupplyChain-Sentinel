@@ -1,6 +1,6 @@
 # SupplyChain Sentinel
 
-A portfolio-grade supply-chain decision-support prototype. It combines a trained shipment-delay classifier, single-shipment risk assessment, CSV/XLSX portfolio upload, operational summaries, and downloadable CSV, Excel, and PDF reports.
+supply-chain decision-support prototype. It combines a trained shipment-delay classifier, single-shipment risk assessment, CSV/XLSX portfolio upload, operational summaries, and downloadable CSV, Excel, and PDF reports.
 
 > **Important:** The bundled training data is synthetic demonstration data. Predictions are model estimates, not guarantees. Validate on representative, properly licensed operational data before any business use.
 
